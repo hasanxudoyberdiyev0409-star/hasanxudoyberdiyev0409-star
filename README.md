@@ -1,4 +1,4 @@
-# 🌌 HASAN | Developer
+#  HASAN | Developer
 
 ![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=7AA2F7&center=true&vCenter=true&width=600&lines=Aspiring+Software+Developer;Python+%7C+JavaScript;Building+Ideas+Into+Reality)
 
@@ -8,11 +8,11 @@
 
 ## 👨‍💻 About Me
 
-- 🎓 Student & aspiring developer
-- 🐍 Python enthusiast
-- ☁️ Exploring Cloudflare Workers
-- 🗄️ Learning APIs, databases and backend architecture
-- 🚀 Building real-world projects
+- Student passionate about software development
+- Working with Python and JavaScript
+- Exploring Cloudflare Workers and serverless technologies
+- Learning backend development, APIs and database systems
+- Turning ideas into practical projects
 
 ## ⚡ Tech Stack
 
@@ -30,7 +30,7 @@
 |---|---|
 | 🌌 AstroCode | Astronomy Telegram Bot |
 | 📚 Navoiy Izdoshlari | Educational Testing Platform |
-| 🤖 Kvantuzbbot | Telegram Webhook Bot |
+| 🤖 Kvantuzbbot | Astronomy Telegram Bot |
 
 ## 📊 GitHub Statistics
 
@@ -44,6 +44,6 @@
 
 ## 💭 My Philosophy
 
-> "First, solve the problem. Then, write the code."
+> "Learn continuously. Build consistently. Improve endlessly."
 
 ⭐ Thanks for visiting my profile!
