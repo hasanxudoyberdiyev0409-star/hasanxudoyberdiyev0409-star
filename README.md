@@ -17,7 +17,9 @@
 
 ## ⚡ Tech Stack
 
-\<p align="center">   \<img src="[https://skillicons.dev/icons?i=python,js,html,css,fastapi,supabase,cloudflare,git,github,vscode&theme=dark](https://skillicons.dev/icons?i=python,js,html,css,fastapi,supabase,cloudflare,git,github,vscode\&theme=dark)" /> \</p>
+\<p align="center">
+&#x20; \<img src="[https://skillicons.dev/icons?i=python,js,html,css,fastapi,supabase,cloudflare,git,github,vscode&theme=dark](https://skillicons.dev/icons?i=python,js,html,css,fastapi,supabase,cloudflare,git,github,vscode\&theme=dark)" />
+\</p>
 
 ## 🚀 Featured Projects
 
