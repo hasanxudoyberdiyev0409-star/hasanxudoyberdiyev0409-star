@@ -1,54 +1,49 @@
-# 🌌 Hey, I'm Hasan!
+# 🌌 HASAN | Developer
 
-\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=7AA2F7&center=true&vCenter=true&width=600&lines=Aspiring+Software+Developer;Python+%7C+JavaScript+Developer;Building+Ideas+Into+Reality;Always+Learning+Something+New](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=24\&pause=1000\&color=7AA2F7\&center=true\&vCenter=true\&width=600\&lines=Aspiring+Software+Developer;Python+%7C+JavaScript+Developer;Building+Ideas+Into+Reality;Always+Learning+Something+New)" alt="Typing SVG" /> \</p>
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=7AA2F7&center=true&vCenter=true&width=600&lines=Aspiring+Software+Developer;Python+%7C+JavaScript;Building+Ideas+Into+Reality)
 
-\<p align="center">   \<img src="[https://komarev.com/ghpvc/?username=hasanxudoyberdiyev0409-star&label=PROFILE+VIEWS&color=7AA2F7&style=for-the-badge](https://komarev.com/ghpvc/?username=hasanxudoyberdiyev0409-star\&label=PROFILE+VIEWS\&color=7AA2F7\&style=for-the-badge)" alt="Profile views" /> \</p>
+![Profile Views](https://komarev.com/ghpvc/?username=hasanxudoyberdiyev0409-star&color=7AA2F7&style=flat-square)
 
 ---
 
 ## 👨‍💻 About Me
 
-- 🎓 Student and aspiring software developer.
-- 🐍 Interested in Python and backend development.
-- ☁️ Exploring Cloudflare Workers and serverless technologies.
-- 🗄️ Learning APIs, databases, and system architecture.
-- 🚀 Turning ideas into functional projects.
-- 🌱 Improving my skills one project at a time.
+- 🎓 Student & aspiring developer
+- 🐍 Python enthusiast
+- ☁️ Exploring Cloudflare Workers
+- 🗄️ Learning APIs, databases and backend architecture
+- 🚀 Building real-world projects
 
 ## ⚡ Tech Stack
 
-\<p align="center">
-&#x20; \<img src="[https://skillicons.dev/icons?i=python,js,html,css,fastapi,supabase,cloudflare,git,github,vscode&theme=dark](https://skillicons.dev/icons?i=python,js,html,css,fastapi,supabase,cloudflare,git,github,vscode\&theme=dark)" />
-\</p>
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![HTML](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
 
-## 🚀 Featured Projects
+## 🚀 My Projects
 
-| Project              | Description                            |
-| -------------------- | -------------------------------------- |
-| 🌌 AstroCode         | Astronomy-focused Telegram bot         |
-| 📚 Navoiy Izdoshlari | Educational testing platform           |
-| 🤖 Kvantuzbbot       | Telegram bot with webhook architecture |
+| Project | Description |
+|---|---|
+| 🌌 AstroCode | Astronomy Telegram Bot |
+| 📚 Navoiy Izdoshlari | Educational Testing Platform |
+| 🤖 Kvantuzbbot | Telegram Webhook Bot |
 
-## 📊 GitHub Analytics
+## 📊 GitHub Statistics
 
-\<p align="center">   \<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=hasanxudoyberdiyev0409-star&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=hasanxudoyberdiyev0409-star\&show_icons=true\&theme=tokyonight\&hide_border=true)" />   \<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=hasanxudoyberdiyev0409-star&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=hasanxudoyberdiyev0409-star\&layout=compact\&theme=tokyonight\&hide_border=true)" /> \</p>
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=hasanxudoyberdiyev0409-star&show_icons=true&theme=tokyonight&hide_border=true)
 
-\<p align="center">   \<img width="75%" src="[https://github-readme-streak-stats.herokuapp.com/?user=hasanxudoyberdiyev0409-star&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=hasanxudoyberdiyev0409-star\&theme=tokyonight\&hide_border=true)" /> \</p>
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=hasanxudoyberdiyev0409-star&layout=compact&theme=tokyonight&hide_border=true)
 
-## 🐍 Contribution Snake
-
-\<p align="center">   \<img src="[https://raw.githubusercontent.com/hasanxudoyberdiyev0409-star/hasanxudoyberdiyev0409-star/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/hasanxudoyberdiyev0409-star/hasanxudoyberdiyev0409-star/output/github-contribution-grid-snake-dark.svg)" alt="Contribution Snake" /> \</p>
-
-## 💭 Developer Mindset
-
-\<p align="center">
-&#x20; \<i>"First, solve the problem. Then, write the code."\</i>
-\</p>
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=hasanxudoyberdiyev0409-star&theme=tokyonight&hide_border=true)
 
 ---
 
-\<p align="center">
-&#x20; \<b>Thanks for visiting my profile!\</b>
-&#x20; \<br/>
-&#x20; ⭐ Keep building. Keep learning.
-\</p>
+## 💭 My Philosophy
+
+> "First, solve the problem. Then, write the code."
+
+⭐ Thanks for visiting my profile!
